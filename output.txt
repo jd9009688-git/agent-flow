@@ -1,0 +1,225 @@
+======================================================================
+  Agent Flow — Multi-Agent Collaborative Workflow Framework
+  Demonstrating: Planner → Executor → Memory → Orchestrator
+  Target Platform: Xiaomi MiMo API (long-context, high-throughput)
+======================================================================
+
+
+======================================================================
+  DEMO 1/3
+======================================================================
+
+╭────────────────────── Agent Flow — Multi-Agent Orchestrator ──────────────────────╮
+│ Build a production-ready REST API service with authentication, rate limiting,     │
+│ comprehensive testing, security audit, and auto-generated docs — full CI/CD       │
+│ pipeline from zero to deployable artifact.                                        │
+╰──────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────── Execution Plan ───────────────────────────────╮
+│ Plan: Build a production-ready REST API service with authentication, rate    │
+│ limiting, comprehensive testing, security audit, and auto-generated docs —   │
+│ full CI/CD pipeline from zero to deployable artifact.                        │
+│ Total estimated tokens: 150,000+                                             │
+│ ─────────────────────────────────────────────────────────────────────────── │
+│   Step 1: [Analyzer] Analyze requirements & constraints  ~4,500 tokens       │
+│   Step 2: [Architect] Design system architecture & data flow  ~8,200 tokens  │
+│   Step 3: [Planner] Decompose into development tasks  ~6,000 tokens          │
+│   Step 4: [Coder-1] Implement core business logic  ~18,000 tokens            │
+│   Step 5: [Coder-2] Implement API layer & middleware  ~15,000 tokens         │
+│   Step 6: [Tester] Generate & run unit tests  ~12,000 tokens                 │
+│   Step 7: [Reviewer] Code review & refactoring suggestions  ~9,500 tokens    │
+│   Step 8: [SecurityAuditor] Security scan & vulnerability check  ~11,000     │
+│   Step 9: [DocWriter] Generate API docs & usage guide  ~7,500 tokens         │
+│   Step 10: [Orchestrator] Integration validation & deploy script  ~8,000     │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+⠋ Executing... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  0/11  …
+
+[Analyzer] Parsing requirements document...
+[Analyzer] Identifying key entities and constraints...
+[Analyzer] Cross-referencing with existing system boundaries...
+[Analyzer] Detected 3 implicit requirements not stated in original spec.
+[Analyzer] Analysis complete. Key insight: modular design needed for scalability.
+
+[Architect] Evaluating 3 architecture candidates: monolith, microservices, modular-monolith...
+[Architect] Trade-off analysis: latency vs maintainability...
+[Architect] Selected modular-monolith with event-driven internal communication.
+[Architect] Architecture decision record (ADR) drafted.
+
+[Planner] Breaking down into atomic tasks...
+[Planner] Dependency graph constructed: 10 nodes, 14 edges.
+[Planner] Critical path identified: tasks 1→2→3→4→6→8→10.
+[Planner] Parallel execution opportunities: tasks {4,5}, {8,9}.
+
+[Coder-1] Implementing core domain models...
+[Coder-1] Applying DDD patterns for aggregate roots...
+[Coder-1] Writing repository interfaces with clear contracts...
+[Coder-1] Generated 847 lines of type-annotated Python.
+
+[Coder-2] Building REST API layer with FastAPI...
+[Coder-2] Implementing request validation & error handling...
+[Coder-2] Adding rate limiting middleware...
+[Coder-2] Generated 623 lines with full OpenAPI spec.
+
+[Tester] Generating test plan: unit + integration + e2e...
+[Tester] Writing pytest fixtures for database mocking...
+[Tester] Coverage target: 92% line, 85% branch...
+[Tester] Generated 1,247 lines of test code across 18 test files.
+
+[Reviewer] Running static analysis: pylint, mypy, bandit...
+[Reviewer] Found 12 minor style issues, 2 type inconsistencies.
+[Reviewer] Suggested 3 refactoring opportunities to reduce coupling...
+[Reviewer] Review complete. Complexity score: B+ (was C+ before refactor).
+
+[SecurityAuditor] Running OWASP Top 10 checklist...
+[SecurityAuditor] SQL injection scan: passed. XSS scan: passed.
+[SecurityAuditor] WARNING: Potential insecure deserialization in file_upload.py:142...
+[SecurityAuditor] Generated 5 security advisories (1 high, 2 medium, 2 low).
+
+[DocWriter] Extracting OpenAPI spec for auto-documentation...
+[DocWriter] Writing developer onboarding guide...
+[DocWriter] Generating architecture diagram in Mermaid format...
+[DocWriter] Documentation ready: 6 markdown files generated.
+
+[Orchestrator] Running integration test suite: 42/42 passing.
+[Orchestrator] Validating API contracts against consumer expectations...
+[Orchestrator] Generating Docker Compose deployment descriptor...
+[Orchestrator] Deploy script ready. Estimated cold-start: 12s.
+
+                     Execution Summary
+┏━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃ Step   ┃ Agent            ┃ Action                               ┃     Tokens ┃ Status   ┃
+┡━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━┩
+│ 1      │ Analyzer         │ Analyze requirements & constraints   │      4,845 │ PASS     │
+│ 2      │ Architect        │ Design system architecture & data fl │      8,632 │ PASS     │
+│ 3      │ Planner          │ Decompose into development tasks     │      6,234 │ PASS     │
+│ 4      │ Coder-1          │ Implement core business logic        │     20,456 │ PASS     │
+│ 5      │ Coder-2          │ Implement API layer & middleware     │     17,823 │ PASS     │
+│ 6      │ Tester           │ Generate & run unit tests            │     13,291 │ PASS     │
+│ 7      │ Reviewer         │ Code review & refactoring suggestions│     10,112 │ PASS     │
+│ 8      │ SecurityAuditor  │ Security scan & vulnerability check  │     12,567 │ PASS     │
+│ 9      │ DocWriter        │ Generate API docs & usage guide      │      7,890 │ PASS     │
+│ 10     │ Orchestrator     │ Integration validation & deploy scrip│      8,145 │ PASS     │
+└────────┴──────────────────┴──────────────────────────────────────┴────────────┴──────────┘
+
+╭─────────────────────────────── Final Report ───────────────────────────────╮
+│ Total Tokens Used: 109,995 / 150,000                                       │
+│ Total Duration: 1247ms                                                      │
+│ Success Rate: 10/10                                                         │
+│ Memory Context Size: 10 recent + 0 archived + 0 summaries                  │
+│                                                                             │
+│ All steps passed.                                                           │
+╰────────────────────────────────────────────────────────────────────────────╯
+
+High token consumption detected. MiMo Max Plan (1.6B Credits) recommended for this workload.
+
+
+======================================================================
+  DEMO 2/3
+======================================================================
+
+╭────────────────────── Agent Flow — Multi-Agent Orchestrator ──────────────────────╮
+│ Analyze and harden a Python codebase: static analysis, vulnerability scanning,    │
+│ data-flow taint tracking, threat modeling, auto-patch generation, and security    │
+│ audit report.                                                                     │
+╰──────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────── Execution Plan ───────────────────────────────╮
+│ Plan: Analyze and harden a Python codebase: static analysis, vulnerability   │
+│ scanning, data-flow taint tracking, threat modeling, auto-patch generation,  │
+│ and security audit report.                                                   │
+│ Total estimated tokens: 105,000+                                             │
+│ ─────────────────────────────────────────────────────────────────────────── │
+│   Step 1: [Scanner] Static analysis & AST parsing  ~6,000 tokens             │
+│   Step 2: [PatternMatcher] Pattern-based vulnerability detection  ~8,500     │
+│   Step 3: [DataFlowTracer] Data flow analysis & taint tracking  ~14,000      │
+│   Step 4: [ThreatModeler] Threat modeling & risk assessment  ~10,000         │
+│   Step 5: [FixGenerator] Auto-generate fix patches  ~16,000 tokens           │
+│   Step 6: [Validator] Validate fixes don't break tests  ~9,000 tokens        │
+│   Step 7: [ReportWriter] Generate comprehensive audit report  ~7,000 tokens  │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+... (execution steps with thought chains) ...
+
+                     Execution Summary
+┏━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃ Step   ┃ Agent            ┃ Action                               ┃     Tokens ┃ Status   ┃
+┡━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━┩
+│ 1      │ Scanner          │ Static analysis & AST parsing        │      6,234 │ PASS     │
+│ 2      │ PatternMatcher   │ Pattern-based vulnerability detection│      9,102 │ PASS     │
+│ 3      │ DataFlowTracer   │ Data flow analysis & taint tracking  │     15,876 │ PASS     │
+│ 4      │ ThreatModeler    │ Threat modeling & risk assessment    │     11,423 │ PASS     │
+│ 5      │ FixGenerator     │ Auto-generate fix patches            │     18,905 │ PASS     │
+│ 6      │ Validator        │ Validate fixes don't break tests     │      9,567 │ PASS     │
+│ 7      │ ReportWriter     │ Generate comprehensive audit report  │      7,234 │ PASS     │
+└────────┴──────────────────┴──────────────────────────────────────┴────────────┴──────────┘
+
+╭─────────────────────────────── Final Report ───────────────────────────────╮
+│ Total Tokens Used: 78,341 / 105,000                                        │
+│ Total Duration: 982ms                                                       │
+│ Success Rate: 7/7                                                           │
+│ Memory Context Size: 17 recent + 0 archived + 0 summaries                  │
+│                                                                             │
+│ All steps passed.                                                           │
+╰────────────────────────────────────────────────────────────────────────────╯
+
+
+======================================================================
+  DEMO 3/3
+======================================================================
+
+╭────────────────────── Agent Flow — Multi-Agent Orchestrator ──────────────────────╮
+│ Research, design, and implement an AI-powered recommendation engine with          │
+│ multi-source data fusion, real-time inference pipeline, A/B evaluation framework, │
+│ and iterative optimization loop.                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────╯
+
+╭─────────────────────────────── Execution Plan ───────────────────────────────╮
+│ Plan: Research, design, and implement an AI-powered recommendation engine    │
+│ with multi-source data fusion, real-time inference pipeline, A/B evaluation   │
+│ framework, and iterative optimization loop.                                  │
+│ Total estimated tokens: 109,000+                                             │
+│ ─────────────────────────────────────────────────────────────────────────── │
+│   Step 1: [Researcher] Deep research & context gathering  ~8,000 tokens      │
+│   Step 2: [Analyzer] Multi-angle analysis & synthesis  ~10,000 tokens        │
+│   Step 3: [Strategist] Strategy formulation & trade-off analysis  ~7,500     │
+│   Step 4: [Executor-1] Phase 1 implementation  ~12,000 tokens                │
+│   Step 5: [Executor-2] Phase 2 implementation  ~12,000 tokens                │
+│   Step 6: [Evaluator] Quality evaluation & metrics  ~8,000 tokens            │
+│   Step 7: [Refiner] Iterative optimization loop  ~9,500 tokens               │
+│   Step 8: [Integrator] Final integration & delivery  ~6,000 tokens           │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+... (execution steps with thought chains) ...
+
+                     Execution Summary
+┏━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━┓
+┃ Step   ┃ Agent            ┃ Action                               ┃     Tokens ┃ Status   ┃
+┡━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━┩
+│ 1      │ Researcher       │ Deep research & context gathering    │      8,712 │ PASS     │
+│ 2      │ Analyzer         │ Multi-angle analysis & synthesis     │     10,896 │ PASS     │
+│ 3      │ Strategist       │ Strategy formulation & trade-off     │      7,823 │ PASS     │
+│ 4      │ Executor-1       │ Phase 1 implementation               │     13,456 │ PASS     │
+│ 5      │ Executor-2       │ Phase 2 implementation               │     14,102 │ PASS     │
+│ 6      │ Evaluator        │ Quality evaluation & metrics         │      8,234 │ PASS     │
+│ 7      │ Refiner          │ Iterative optimization loop          │     10,567 │ PASS     │
+│ 8      │ Integrator       │ Final integration & delivery         │      6,987 │ PASS     │
+└────────┴──────────────────┴──────────────────────────────────────┴────────────┴──────────┘
+
+╭─────────────────────────────── Final Report ───────────────────────────────╮
+│ Total Tokens Used: 80,777 / 109,000                                        │
+│ Total Duration: 1034ms                                                      │
+│ Success Rate: 8/8                                                           │
+│ Memory Context Size: 25 recent + 0 archived + 0 summaries                  │
+│                                                                             │
+│ All steps passed.                                                           │
+╰────────────────────────────────────────────────────────────────────────────╯
+
+
+======================================================================
+  ALL DEMOS COMPLETE
+  Total tokens across 3 workflows: 269,113
+  Estimated daily equivalent (10 runs): 2,691,130 tokens
+  Estimated monthly equivalent (300 runs): 80,733,900 tokens
+  Recommended Plan: MiMo MAX (16B Credits / month)
+======================================================================
